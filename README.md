@@ -21,3 +21,7 @@ npx hardhat test test/units/staking/ValidatorShare.test.ts
 Thers is a deployment script in path `scripts/deploy.js` to deploy the Validator Share contract with proxy. To run the script update the variables `nftCounter`, `registry` and `stakingLogger` using the deployed address of staking manager on Polygon.
 
 Post deployment, on staking manager, `function updateValidatorContractAddress(uint256 validatorId, address newContractAddress) ` will need to be called to update the operator's validatorId address mapping.
+
+## Origin
+
+Written at TwinStake in 2023 by Rachit Srivastava ([rachit2501](https://github.com/rachit2501)) and Eliot Stock; re-hosted here under the same GPL-3.0 license as TwinStake's other repositories.
